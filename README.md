@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Therapy&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Therapy banner" />
 # MuseAi-Therapy
 > Muse Alert — a static, safety-first scaffold for check-ins, SOS reports, trusted contacts, and recall guidance.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -17,6 +16,14 @@
 > **Important:** Muse Alert is not a doctor, therapist, lawyer, emergency service, or investigator. Muse and Meta are not licensed doctors or therapists. For immediate danger, contact local emergency services directly.
 
 ![Muse Alert public landing page](assets/screenshots/public-landing-page.png)
+
+## Diagrams
+
+![The escalation ladder](images/escalation-ladder.png)
+
+![What the scaffold includes](images/what-is-included.png)
+
+![Safety boundaries](images/safety-boundaries.png)
 
 ## Why this exists
 
