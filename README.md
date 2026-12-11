@@ -1,4 +1,7 @@
 <div align="center">
+
+![MuseAi-Therapy](assets/hero.svg)
+
 # MuseAi-Therapy
 > Muse Alert — a static, safety-first scaffold for check-ins, SOS reports, trusted contacts, and recall guidance.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)

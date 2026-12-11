@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Therapy, please cite it as below."
+type: software
+title: MuseAi-Therapy
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Alert — a static, safety-first scaffold for check-ins, SOS reports, trusted contacts, and recall guidance."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Therapy"
+url: "https://museaibot.github.io/MuseAi-Therapy/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
