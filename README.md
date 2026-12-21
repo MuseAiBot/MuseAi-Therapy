@@ -1,6 +1,5 @@
 <div align="center">
 
-![MuseAi-Therapy](assets/hero.svg)
 
 # MuseAi-Therapy
 > Muse Alert — a static, safety-first scaffold for check-ins, SOS reports, trusted contacts, and recall guidance.
